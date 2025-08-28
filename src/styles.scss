@@ -1,1 +1,161 @@
 /* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: "Zain-Regular";
+    src: url(./assets/fonts/Zain/Zain-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Zain-ExtraLight";
+    src: url(./assets/fonts/Zain/Zain-ExtraLight.ttf);
+}
+
+@font-face {
+    font-family: "Zain-Light";
+    src: url(./assets/fonts/Zain/Zain-Light.ttf);
+}
+
+@font-face {
+    font-family: "Zain-Bold";
+    src: url(./assets/fonts/Zain/Zain-Bold.ttf);
+}
+
+@font-face {
+    font-family: "Zain-ExtraBold";
+    src: url(./assets/fonts/Zain/Zain-ExtraBold.ttf);
+}
+
+@font-face {
+    font-family: "Zain-Black";
+    src: url(./assets/fonts/Zain/Zain-Black.ttf);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Variables
+$primary-color: #155D97;
+$secondary-color: #008BBF;
+$background-color: #C4E7F780;
+$text-font: 'Zain-Extrabold';
+
+// Global Styles
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font-family: $text-font;
+    background: #ffffff;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.card {
+    background: $background-color;
+    padding: 50px;
+    text-align: center;
+    border-radius: 20px;
+    max-width: 750px;
+    width: 100%;
+
+    .logo {
+        width: 50px;
+        margin-bottom: 20px;
+    }
+
+    .heading-arabic {
+        font-size: 28px;
+        font-weight: 800;
+        margin: 10px 0;
+        background: linear-gradient(90.16deg, #0C568C 12.31%, #009FDB 91.19%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .text-arabic {
+        font-family: 'Zain-Bold' !important;
+        font-size: 18px;
+        font-weight: 800;
+        color: $primary-color;
+        margin-bottom: 40px;
+    }
+
+    .heading-english {
+        font-size: 26px;
+        font-weight: 800;
+        margin: 10px 0;
+        background: linear-gradient(90.16deg, #0C568C 12.31%, #009FDB 91.19%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .text-english {
+        font-family: 'Zain-Bold' !important;
+        font-size: 16px;
+        font-weight: 800;
+        color: $primary-color;
+    }
+
+    .second-text {
+        font-family: 'Zain-Bold' !important;
+        font-size: 16px;
+        font-weight: 100;
+        color: $secondary-color;
+    }
+}
+
+// Responsive styles
+@media (max-width: 768px) {
+    .card {
+        padding: 30px;
+
+        .heading-arabic {
+            font-size: 24px;
+        }
+
+        .text-arabic {
+            font-size: 16px;
+        }
+
+        .heading-english {
+            font-size: 22px;
+        }
+
+        .text-english {
+            font-size: 14px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 20px;
+
+        .logo {
+            width: 60px;
+        }
+
+        .heading-arabic,
+        .heading-english {
+            font-size: 20px;
+        }
+
+        .text-arabic,
+        .text-english {
+            font-size: 14px;
+        }
+    }
+}
